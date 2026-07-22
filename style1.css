@@ -1,0 +1,46 @@
+/* ==================================
+   External CSS File
+   ================================== */
+
+
+/* Universal Selector */
+
+*{
+    font-family: Arial, sans-serif;
+}
+
+
+/* ID Selector */
+
+#about{
+    color: navy;
+    text-decoration: underline;
+}
+
+
+/* Class Selector */
+
+.banner{
+    font-weight: bold;
+    font-size:18px;
+}
+
+.contact{
+    background-color:#dff6ff;
+    border:2px solid navy;
+    padding:10px;
+}
+
+
+/* Grouping Selector */
+
+h1, h3{
+    color: darkgreen;
+}
+
+
+/* CSS Comment */
+
+img{
+    border:3px solid black;
+}
